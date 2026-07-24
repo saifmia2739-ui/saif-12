@@ -1,0 +1,20 @@
+h1{
+    color: aqua;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(180, 98, 112);
+}
+
+
+
+img{
+    width: 100%;
+}
+.news-details{
+    width:60%;
+    margin: auto;
+
+}
+.news-details-img{
+    width: 100px;
+    height: 200px;
+}
